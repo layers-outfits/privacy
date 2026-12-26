@@ -51,7 +51,9 @@ You can withdraw your permission at any time in Settings. The app will ask again
 
 ## 4. Anonymous account, limits and subscriptions
 
-When the app first contacts our server, usually at first launch, Supabase creates an anonymous account with a random identifier. A sign-in token is kept in the iPhone Keychain on that device only. It can remain after you delete and reinstall the app.
+When you first make an AI request, or when the app checks the limits of your subscription, Supabase creates an anonymous account with a random identifier. A sign-in token is kept in the iPhone Keychain on that device only. It can remain after you delete and reinstall the app.
+
+After you delete the account, only the number of free AI requests you have used stays in the Keychain. The app sends it to the server with its requests so that the free limit does not start over.
 
 To count free and paid AI requests and to prevent abuse, we store for each request: the account identifier, the type of operation, the date and time, whether it was paid or refunded and, for subscribers, the App Store environment and original transaction identifier.
 
@@ -92,16 +94,21 @@ Our database is hosted in the European Union (Ireland). Server functions and pro
 ## 9. How long we keep data
 
 - Data on your iPhone: until you delete it or remove the app.
-- Anonymous account and request records: while the service operates, or until you ask us to delete them, unless the law requires us to keep them.
+- Anonymous account: until you delete it.
+- Request records: while the service operates, or until you ask us to delete them, unless the law requires us to keep them. When you delete the account, they are detached from it. Records of subscribers keep the Apple purchase identifier.
 - Technical logs: for the period set by our hosting provider.
 - Support emails: as long as needed to handle your request.
 - Data held by AI providers: as described in section 3.
 
 ## 10. Deleting your data
 
-**Settings > Delete All Data** removes items, outfits and photos from your iPhone. It does not delete the anonymous account or request records on the server and does not cancel a subscription. Cancel subscriptions in your Apple Account settings.
+**Settings > Delete All Data** removes items, outfits and photos from your iPhone. It does not delete the anonymous account.
 
-To delete server records, email layers.outfits@gmail.com. Because we do not know who you are, we may ask for information that links you to the records, such as your App Store order ID. Without it we may be unable to find them.
+**Settings > Delete Account** deletes the account on the server and the data on your iPhone.
+
+Neither cancels a subscription. Cancel subscriptions in your Apple Account settings.
+
+To delete the remaining purchase records, email layers.outfits@gmail.com. Because we do not know who you are, we may ask for information that links you to the records, such as your App Store order ID. Without it we may be unable to find them.
 
 ## 11. Your rights
 
@@ -182,7 +189,9 @@ Ilya Maiseyenka, layers.outfits@gmail.com
 
 ## 4. Анонимный аккаунт, лимиты и подписки
 
-При первом обращении приложения к серверу, обычно при первом запуске, Supabase создаёт анонимный аккаунт со случайным идентификатором. Токен входа хранится в Связке ключей iPhone только на этом устройстве и может остаться после удаления и повторной установки приложения.
+Когда вы впервые делаете ИИ-запрос или приложение проверяет лимиты вашей подписки, Supabase создаёт анонимный аккаунт со случайным идентификатором. Токен входа хранится в Связке ключей iPhone только на этом устройстве и может остаться после удаления и повторной установки приложения.
+
+После удаления аккаунта в Связке ключей остаётся только число потраченных бесплатных ИИ-запросов. Приложение передаёт его на сервер вместе с запросами, чтобы бесплатный лимит не начинался заново.
 
 Чтобы считать бесплатные и платные ИИ-запросы и предотвращать злоупотребления, по каждому запросу мы храним: идентификатор аккаунта, тип операции, дату и время, был ли он платным или возвращённым, а для подписчиков среду App Store и исходный идентификатор транзакции.
 
@@ -223,16 +232,21 @@ Ilya Maiseyenka, layers.outfits@gmail.com
 ## 9. Сроки хранения
 
 - Данные на iPhone: пока вы их не удалите или не удалите приложение.
-- Анонимный аккаунт и записи о запросах: пока работает сервис или пока вы не попросите их удалить, если закон не требует хранить дольше.
+- Анонимный аккаунт: пока вы его не удалите.
+- Записи о запросах: пока работает сервис или пока вы не попросите их удалить, если закон не требует хранить дольше. При удалении аккаунта они отвязываются от него. В записях подписчиков остаётся идентификатор покупки Apple.
 - Технические журналы: в течение срока, установленного хостинг-провайдером.
 - Письма в поддержку: пока нужны для решения вопроса.
 - Данные у ИИ-провайдеров: как описано в разделе 3.
 
 ## 10. Удаление данных
 
-**Настройки > Удалить все данные** удаляет вещи, образы и фото с iPhone. Это не удаляет анонимный аккаунт и записи о запросах на сервере и не отменяет подписку. Подписка отменяется в настройках Apple Account.
+**Настройки > Удалить все данные** удаляет вещи, образы и фото с iPhone. Это не удаляет анонимный аккаунт.
 
-Чтобы удалить записи на сервере, напишите на layers.outfits@gmail.com. Мы не знаем, кто вы, поэтому можем попросить сведения, позволяющие найти записи, например номер заказа App Store. Без них найти записи может не получиться.
+**Настройки > Удалить аккаунт** удаляет аккаунт на сервере и данные на iPhone.
+
+Ни то, ни другое не отменяет подписку. Она отменяется в настройках Apple Account.
+
+Чтобы удалить оставшиеся записи о покупке, напишите на layers.outfits@gmail.com. Мы не знаем, кто вы, поэтому можем попросить сведения, позволяющие найти записи, например номер заказа App Store. Без них найти записи может не получиться.
 
 ## 11. Ваши права
 
