@@ -41,9 +41,9 @@ Photo enhancement and mannequin try-on work through an online service. Before th
 
 1. Our server function, hosted by Supabase.
 2. OpenRouter, Inc. (United States), which routes the request.
-3. Google, which runs the image model and returns the result.
+3. BytePlus Pte. Ltd. (Singapore, part of the ByteDance group), which runs the Seedream image model and returns the result.
 
-We do not store the images you send or the results on our servers. OpenRouter states that it does not store prompts and images by default beyond what routing, security, billing and legal compliance require. Google does not use them to train its models. It may keep them for a limited time, currently up to 55 days, or up to 90 days for content flagged by its safety systems, to detect abuse. Authorised reviewers may see flagged content. OpenRouter also screens requests for child sexual abuse material and may retain and report it.
+We do not store the images you send or the results on our servers. OpenRouter states that it does not store prompts and images by default beyond what routing, security, billing and legal compliance require. According to OpenRouter, ByteDance does not use them to train its models, and the period for which ByteDance retains them is not specified. BytePlus may store requests and results for content safety; content flagged by its filter is retained for 180 days in Malaysia. OpenRouter also screens requests for child sexual abuse material and may retain and report it.
 
 Please upload photos of clothing and accessories only. A cut-out may include parts of a person who was wearing the item. Do not upload images of other people without their permission.
 
@@ -79,7 +79,8 @@ If you email us, we receive your address and whatever you write or attach, and u
 | --- | --- | --- |
 | Supabase, Inc. | Server, database, anonymous accounts | https://supabase.com/privacy |
 | OpenRouter, Inc. | Routing of AI requests | https://openrouter.ai/privacy |
-| Google | AI image model and our support mailbox | https://policies.google.com/privacy |
+| BytePlus Pte. Ltd. (ByteDance) | AI image model | https://docs.byteplus.com/en/docs/legal/docs-privacy-policy |
+| Google | Our support mailbox | https://policies.google.com/privacy |
 | Apple | App Store, payments, backups | https://www.apple.com/legal/privacy/ |
 
 We may also disclose data when the law requires it, or to a successor if the app is transferred, under this policy.
@@ -108,7 +109,7 @@ You can withdraw your consent in Settings at any time. Your rights and how to us
 
 The Law of the Republic of Belarus of 7 May 2021 No. 99-Z “On Personal Data Protection” applies. We process your data by collecting, storing, using, transferring and deleting it by automated means. Your consent to AI uploads is valid until you withdraw it. If you refuse, only the AI features are unavailable.
 
-OpenRouter and Google process data in the United States and possibly other countries that Belarusian law does not treat as providing an adequate level of protection. The risks are that foreign authorities may access data under local law and that you may have fewer ways to protect your rights. By allowing an upload you agree to this transfer.
+OpenRouter processes data in the United States, and BytePlus in Malaysia, Indonesia and/or the EEA; data may also be processed in other countries that Belarusian law does not treat as providing an adequate level of protection. The risks are that foreign authorities may access data under local law and that you may have fewer ways to protect your rights. By allowing an upload you agree to this transfer.
 
 You may withdraw consent, get information about the processing of your data, have it corrected or deleted, and once a year get information about transfers to third parties free of charge. We answer requests for information about processing within 5 working days and other requests within 15 days. The law requires a written application or an electronic document with your name, address, date of birth, the request and your signature. You may send it to the address in this policy, and you can also simply email us.
 
@@ -116,7 +117,7 @@ You may appeal against our actions to the National Personal Data Protection Cent
 
 ## 12. Children
 
-Layers is intended for people aged 18 or older, in line with the terms of our AI providers. We do not knowingly collect data from anyone under 18. Contact us if you believe a minor has used the AI features and we will delete the related records.
+Layers is intended for people aged 18 or older. We do not knowingly collect data from anyone under 18. Contact us if you believe a minor has used the AI features and we will delete the related records.
 
 ## 13. Security
 
@@ -171,9 +172,9 @@ Ilya Maiseyenka, layers.outfits@gmail.com
 
 1. На нашу серверную функцию, размещённую в Supabase.
 2. В OpenRouter, Inc. (США), который маршрутизирует запрос.
-3. В Google, где работает модель изображений, возвращающая результат.
+3. В BytePlus Pte. Ltd. (Сингапур, группа ByteDance), где работает модель изображений Seedream, возвращающая результат.
 
-Мы не храним на своих серверах ни отправленные изображения, ни результаты. По заявлению OpenRouter, по умолчанию он не хранит запросы и изображения дольше, чем нужно для маршрутизации, безопасности, расчётов и соблюдения закона. Google не использует их для обучения своих моделей. Он может хранить запросы и результаты ограниченное время (сейчас до 55 дней, а для отмеченного системами безопасности до 90 дней) для выявления злоупотреблений. Отмеченные материалы могут просматривать уполномоченные сотрудники. OpenRouter также проверяет запросы на материалы о сексуальном насилии над детьми и может сохранять их и сообщать о них.
+Мы не храним на своих серверах ни отправленные изображения, ни результаты. По заявлению OpenRouter, по умолчанию он не хранит запросы и изображения дольше, чем нужно для маршрутизации, безопасности, расчётов и соблюдения закона. По данным OpenRouter, ByteDance не использует их для обучения своих моделей, а срок их хранения у ByteDance не определён. Для безопасности контента BytePlus может хранить запросы и результаты; то, на чём сработал фильтр, хранится 180 дней в Малайзии. OpenRouter также проверяет запросы на материалы о сексуальном насилии над детьми и может сохранять их и сообщать о них.
 
 Загружайте только фото одежды и аксессуаров. В вырезанное изображение могут попасть части тела человека, на котором была вещь. Не загружайте изображения других людей без их разрешения.
 
@@ -209,7 +210,8 @@ Ilya Maiseyenka, layers.outfits@gmail.com
 | --- | --- | --- |
 | Supabase, Inc. | Сервер, база данных, анонимные аккаунты | https://supabase.com/privacy |
 | OpenRouter, Inc. | Маршрутизация ИИ-запросов | https://openrouter.ai/privacy |
-| Google | ИИ-модель и наш ящик поддержки | https://policies.google.com/privacy |
+| BytePlus Pte. Ltd. (ByteDance) | ИИ-модель | https://docs.byteplus.com/en/docs/legal/docs-privacy-policy |
+| Google | Наш ящик поддержки | https://policies.google.com/privacy |
 | Apple | App Store, платежи, резервные копии | https://www.apple.com/legal/privacy/ |
 
 Мы также можем раскрыть данные, если этого требует закон, или передать их новому владельцу приложения на условиях этой политики.
@@ -238,7 +240,7 @@ Ilya Maiseyenka, layers.outfits@gmail.com
 
 К обработке применяется Закон Республики Беларусь от 7 мая 2021 г. № 99-З «О защите персональных данных». Мы собираем, храним, используем, передаём и удаляем данные автоматизированным способом. Согласие на отправку фото в ИИ действует до его отзыва. При отказе недоступны только ИИ-функции.
 
-OpenRouter и Google обрабатывают данные в США и, возможно, в других странах, где по законодательству Беларуси не обеспечивается надлежащий уровень защиты персональных данных. Риски: иностранные органы могут получить доступ к данным по местному законодательству, а возможностей защитить свои права у вас может быть меньше. Разрешая отправку, вы соглашаетесь на такую передачу.
+OpenRouter обрабатывает данные в США, а BytePlus в Малайзии, Индонезии и/или ЕЭЗ; возможна обработка и в других странах, где по законодательству Беларуси не обеспечивается надлежащий уровень защиты персональных данных. Риски: иностранные органы могут получить доступ к данным по местному законодательству, а возможностей защитить свои права у вас может быть меньше. Разрешая отправку, вы соглашаетесь на такую передачу.
 
 Вы вправе отозвать согласие, получить информацию об обработке своих данных, потребовать их изменения или удаления, а также раз в календарный год бесплатно получить сведения о передаче данных третьим лицам. На запрос информации об обработке мы отвечаем в течение 5 рабочих дней, на остальные в течение 15 дней. Закон требует подавать заявление в письменной форме или в виде электронного документа с указанием ФИО, адреса, даты рождения, сути требования и подписью. Направить его можно по адресу из этой политики, а также можно просто написать нам на почту.
 
@@ -246,7 +248,7 @@ OpenRouter и Google обрабатывают данные в США и, воз�
 
 ## 12. Дети
 
-Layers предназначено для пользователей от 18 лет в соответствии с условиями наших ИИ-провайдеров. Мы сознательно не собираем данные лиц младше 18 лет. Если вы считаете, что несовершеннолетний пользовался ИИ-функциями, напишите нам, и мы удалим связанные записи.
+Layers предназначено для пользователей от 18 лет. Мы сознательно не собираем данные лиц младше 18 лет. Если вы считаете, что несовершеннолетний пользовался ИИ-функциями, напишите нам, и мы удалим связанные записи.
 
 ## 13. Безопасность
 
