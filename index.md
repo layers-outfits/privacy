@@ -6,18 +6,18 @@ title: "Layers: AI Outfit Maker Privacy Policy"
 
 # Layers: AI Outfit Maker Privacy Policy
 
-**Effective date:** December 26, 2026
+**Effective date:** December 27, 2026
 
-This policy explains what data the Layers: AI Outfit Maker app for iPhone (“Layers”, “the app”) handles, why, where it goes and what you can do about it. Layers is provided by Ilya Maiseyenka, Republic of Belarus, Belgradskaya St. 1-248, 220065 Minsk (“we”), the controller of your personal data. Contact: layers.outfits@gmail.com.
+This policy explains what data the Layers: AI Outfit Maker app for iPhone and iPad (“Layers”, “the app”) handles, why, where it goes and what you can do about it. Layers is provided by Ilya Maiseyenka, Republic of Belarus, Belgradskaya St. 1-248, 220065 Minsk (“we”), the controller of your personal data. Contact: layers.outfits@gmail.com.
 
 ## 1. Summary
 
-- Your wardrobe and outfits are stored on your iPhone. We do not keep copies of your photos on our servers.
-- Photos of items leave your iPhone only when you use an AI feature and have allowed the upload.
+- Your wardrobe and outfits are stored on your device. We do not keep copies of your photos on our servers.
+- Photos of items leave your device only when you use an AI feature and have allowed the upload.
 - There is no sign-up. We do not ask for your name, email address or phone number.
 - No ads, no analytics SDKs, no tracking across apps, no sale of personal data.
 
-## 2. Data that stays on your iPhone
+## 2. Data that stays on your device
 
 - Photos you take with the camera or choose from your library for items you add. The app receives only the photos you pick.
 - Item cut-outs, categories, outfits, their names and preview images, and AI results you keep.
@@ -51,7 +51,7 @@ You can withdraw your permission at any time in Settings. The app will ask again
 
 ## 4. Anonymous account, limits and subscriptions
 
-When you first make an AI request, or when the app checks the limits of your subscription, Supabase creates an anonymous account with a random identifier. A sign-in token is kept in the iPhone Keychain on that device only. It can remain after you delete and reinstall the app.
+When you first make an AI request, or when the app checks the limits of your subscription, Supabase creates an anonymous account with a random identifier. A sign-in token is kept in the device Keychain on that device only. It can remain after you delete and reinstall the app.
 
 After you delete the account, only the number of free AI requests you have used stays in the Keychain. The app sends it to the server with its requests so that the free limit does not start over.
 
@@ -93,7 +93,7 @@ Our database is hosted in the European Union (Ireland). Server functions and pro
 
 ## 9. How long we keep data
 
-- Data on your iPhone: until you delete it or remove the app.
+- Data on your device: until you delete it or remove the app.
 - Anonymous account: until you delete it.
 - Request records: while the service operates, or until you ask us to delete them, unless the law requires us to keep them. When you delete the account, they are detached from it. Records of subscribers keep the Apple purchase identifier.
 - Technical logs: for the period set by our hosting provider.
@@ -102,9 +102,9 @@ Our database is hosted in the European Union (Ireland). Server functions and pro
 
 ## 10. Deleting your data
 
-**Settings > Delete All Data** removes items, outfits and photos from your iPhone. It does not delete the anonymous account.
+**Settings > Delete All Data** removes items, outfits and photos from your device. It does not delete the anonymous account.
 
-**Settings > Delete Account** deletes the account on the server and the data on your iPhone.
+**Settings > Delete Account** deletes the account on the server and the data on your device.
 
 Neither cancels a subscription. Cancel subscriptions in your Apple Account settings.
 
@@ -142,20 +142,20 @@ Ilya Maiseyenka, layers.outfits@gmail.com
 
 <a id="ru"></a>
 
-# Политика конфиденциальности «Layers: образы с ИИ»
+# Политика конфиденциальности «Layers: AI Outfit Maker»
 
-**Дата вступления в силу:** 26 декабря 2026 г.
+**Дата вступления в силу:** 27 декабря 2026 г.
 
-Здесь описано, какие данные обрабатывает приложение «Layers: образы с ИИ» (далее Layers) для iPhone, зачем, куда они передаются и что вы можете с этим сделать. Приложение предоставляет Моисеенко Илья Александрович, Республика Беларусь, 220065, г. Минск, ул. Белградская, 1-248 («мы»), оператор ваших персональных данных. Связь: layers.outfits@gmail.com.
+Здесь описано, какие данные обрабатывает приложение «Layers: AI Outfit Maker» (далее Layers) для iPhone и iPad, зачем, куда они передаются и что вы можете с этим сделать. Приложение предоставляет Моисеенко Илья Александрович, Республика Беларусь, 220065, г. Минск, ул. Белградская, 1-248 («мы»), оператор ваших персональных данных. Связь: layers.outfits@gmail.com.
 
 ## 1. Коротко
 
-- Гардероб и образы хранятся на вашем iPhone. Копий ваших фото на наших серверах мы не храним.
-- Фото вещей покидают iPhone, только когда вы пользуетесь ИИ-функцией и разрешили отправку.
+- Гардероб и образы хранятся на вашем устройстве. Копий ваших фото на наших серверах мы не храним.
+- Фото вещей покидают устройство, только когда вы пользуетесь ИИ-функцией и разрешили отправку.
 - Регистрации нет. Мы не спрашиваем имя, почту или телефон.
 - Нет рекламы, аналитических SDK, отслеживания между приложениями и продажи персональных данных.
 
-## 2. Данные, которые остаются на iPhone
+## 2. Данные, которые остаются на устройстве
 
 - Фото, снятые камерой или выбранные из медиатеки для добавления вещей. Приложение получает только выбранные вами фото.
 - Вырезанные изображения вещей, категории, образы, их названия и превью, сохранённые результаты ИИ.
@@ -189,7 +189,7 @@ Ilya Maiseyenka, layers.outfits@gmail.com
 
 ## 4. Анонимный аккаунт, лимиты и подписки
 
-Когда вы впервые делаете ИИ-запрос или приложение проверяет лимиты вашей подписки, Supabase создаёт анонимный аккаунт со случайным идентификатором. Токен входа хранится в Связке ключей iPhone только на этом устройстве и может остаться после удаления и повторной установки приложения.
+Когда вы впервые делаете ИИ-запрос или приложение проверяет лимиты вашей подписки, Supabase создаёт анонимный аккаунт со случайным идентификатором. Токен входа хранится в Связке ключей устройства только на этом устройстве и может остаться после удаления и повторной установки приложения.
 
 После удаления аккаунта в Связке ключей остаётся только число потраченных бесплатных ИИ-запросов. Приложение передаёт его на сервер вместе с запросами, чтобы бесплатный лимит не начинался заново.
 
@@ -231,7 +231,7 @@ Ilya Maiseyenka, layers.outfits@gmail.com
 
 ## 9. Сроки хранения
 
-- Данные на iPhone: пока вы их не удалите или не удалите приложение.
+- Данные на устройстве: пока вы их не удалите или не удалите приложение.
 - Анонимный аккаунт: пока вы его не удалите.
 - Записи о запросах: пока работает сервис или пока вы не попросите их удалить, если закон не требует хранить дольше. При удалении аккаунта они отвязываются от него. В записях подписчиков остаётся идентификатор покупки Apple.
 - Технические журналы: в течение срока, установленного хостинг-провайдером.
@@ -240,9 +240,9 @@ Ilya Maiseyenka, layers.outfits@gmail.com
 
 ## 10. Удаление данных
 
-**Настройки > Удалить все данные** удаляет вещи, образы и фото с iPhone. Это не удаляет анонимный аккаунт.
+**Настройки > Удалить все данные** удаляет вещи, образы и фото с устройства. Это не удаляет анонимный аккаунт.
 
-**Настройки > Удалить аккаунт** удаляет аккаунт на сервере и данные на iPhone.
+**Настройки > Удалить аккаунт** удаляет аккаунт на сервере и данные на устройстве.
 
 Ни то, ни другое не отменяет подписку. Она отменяется в настройках Apple Account.
 
