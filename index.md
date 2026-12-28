@@ -6,7 +6,7 @@ title: "Layers: AI Outfit Maker Privacy Policy"
 
 # Layers: AI Outfit Maker Privacy Policy
 
-**Effective date:** December 27, 2026
+**Effective date:** December 28, 2026
 
 This policy explains what data the Layers: AI Outfit Maker app for iPhone and iPad (“Layers”, “the app”) handles, why, where it goes and what you can do about it. Layers is provided by Ilya Maiseyenka, Republic of Belarus, Belgradskaya St. 1-248, 220065 Minsk (“we”), the controller of your personal data. Contact: layers.outfits@gmail.com.
 
@@ -124,7 +124,7 @@ You may appeal against our actions to the National Personal Data Protection Cent
 
 ## 12. Children
 
-Layers is intended for people aged 18 or older. We do not knowingly collect data from anyone under 18. Contact us if you believe a minor has used the AI features and we will delete the related records.
+Layers is intended for people aged 16 or older. We do not knowingly collect data from anyone under 16. Contact us if you believe someone under 16 has used the AI features and we will delete the related records.
 
 ## 13. Security
 
@@ -144,7 +144,7 @@ Ilya Maiseyenka, layers.outfits@gmail.com
 
 # Политика конфиденциальности «Layers: AI Outfit Maker»
 
-**Дата вступления в силу:** 27 декабря 2026 г.
+**Дата вступления в силу:** 28 декабря 2026 г.
 
 Здесь описано, какие данные обрабатывает приложение «Layers: AI Outfit Maker» (далее Layers) для iPhone и iPad, зачем, куда они передаются и что вы можете с этим сделать. Приложение предоставляет Моисеенко Илья Александрович, Республика Беларусь, 220065, г. Минск, ул. Белградская, 1-248 («мы»), оператор ваших персональных данных. Связь: layers.outfits@gmail.com.
 
@@ -262,7 +262,7 @@ OpenRouter обрабатывает данные в США, а BytePlus в Ма�
 
 ## 12. Дети
 
-Layers предназначено для пользователей от 18 лет. Мы сознательно не собираем данные лиц младше 18 лет. Если вы считаете, что несовершеннолетний пользовался AI-функциями, напишите нам, и мы удалим связанные записи.
+Layers предназначено для пользователей от 16 лет. Мы сознательно не собираем данные лиц младше 16 лет. Если вы считаете, что пользователь младше 16 лет пользовался AI-функциями, напишите нам, и мы удалим связанные записи.
 
 ## 13. Безопасность
 
