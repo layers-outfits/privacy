@@ -1,0 +1,161 @@
+/* MARK: - Locale */
+
+.locale--ru,
+.locale--ru:target ~ .locale--en {
+  display: none;
+}
+
+.locale--ru:target {
+  display: block;
+}
+
+/* MARK: - Document */
+
+.document {
+  max-width: calc(720px + var(--space-page) * 2);
+  margin: 0 auto;
+  padding: var(--space-section) var(--space-page);
+  font-size: 17px;
+  line-height: 1.65;
+  overflow-wrap: break-word;
+}
+
+.document__eyebrow,
+.document h1,
+.document h1 + p {
+  text-align: center;
+}
+
+.document h1 {
+  margin: var(--space-medium) 0;
+  font-family: var(--font-display);
+  font-size: min(var(--size-title), 8vw);
+  font-weight: 400;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+.document h1 + p {
+  margin-bottom: var(--space-large);
+  color: var(--color-muted);
+  font-size: 15px;
+}
+
+.document h1 + p strong {
+  font-weight: 400;
+}
+
+.document h2 {
+  margin: 56px 0 var(--space-medium);
+  padding-top: var(--space-large);
+  border-top: 1px solid var(--color-hairline);
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.document h2:first-of-type {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.document p,
+.document ul,
+.document ol {
+  margin: 0 0 var(--space-medium);
+}
+
+.document ul,
+.document ol {
+  padding-left: 22px;
+}
+
+.document ul {
+  list-style: disc;
+}
+
+.document li {
+  margin-bottom: var(--space-small);
+}
+
+.document li::marker {
+  color: var(--color-accent);
+}
+
+.document a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.document h2:first-of-type + ul {
+  padding: 24px 24px 16px 44px;
+  border: 1px solid var(--color-hairline);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+}
+
+/* MARK: - Table */
+
+.document table {
+  width: 100%;
+  margin: 0 0 var(--space-medium);
+  border: 1px solid var(--color-hairline);
+  border-spacing: 0;
+  border-radius: 20px;
+  overflow: hidden;
+  background: var(--color-surface);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.document th,
+.document td {
+  padding: 12px 16px;
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+.document th {
+  background: var(--color-sand);
+  font-weight: 600;
+}
+
+.document tbody tr + tr td {
+  border-top: 1px solid var(--color-hairline);
+}
+
+@media (max-width: 600px) {
+  .document thead {
+    display: none;
+  }
+
+  .document table,
+  .document tbody,
+  .document tr,
+  .document td {
+    display: block;
+  }
+
+  .document tbody tr + tr {
+    border-top: 1px solid var(--color-hairline);
+  }
+
+  .document tbody tr + tr td {
+    border-top: 0;
+  }
+
+  .document td {
+    padding: 0 16px;
+  }
+
+  .document td:first-child {
+    padding-top: 12px;
+    font-weight: 600;
+  }
+
+  .document td:last-child {
+    padding-bottom: 12px;
+  }
+}
