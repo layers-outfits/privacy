@@ -1,0 +1,10 @@
+{%- assign text = site.data[include.lang] -%}
+<div class="locale locale--{{ include.lang }}" id="{{ include.lang }}" lang="{{ include.lang }}">
+  {% include header.html lang=include.lang %}
+  <main class="document">
+    <p class="eyebrow document__eyebrow">{{ text.eyebrow }}</p>
+    {%- capture policy %}{% include {{ include.policy }} %}{% endcapture %}
+    {{ policy | markdownify }}
+  </main>
+  {% include footer.html %}
+</div>

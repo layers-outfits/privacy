@@ -1,0 +1,23 @@
+{%- assign text = site.data.en -%}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ text.meta.title }}</title>
+  <meta name="description" content="{{ text.meta.description }}">
+  <link rel="canonical" href="{{ site.url }}{{ site.baseurl }}/">
+  <link rel="icon" href="/assets/images/icon-64.png">
+  <link rel="apple-touch-icon" href="/assets/images/icon-180.png">
+  {%- assign styles = "tokens,base,components,header,footer" | split: "," %}
+  {%- assign version = site.time | date: "%s" %}
+  {%- for style in styles %}
+  <link rel="stylesheet" href="/assets/css/{{ style }}.css?v={{ version }}">
+  {%- endfor %}
+  <link rel="stylesheet" href="{{ '/assets/css/privacy.css' | relative_url }}?v={{ version }}">
+</head>
+<body>
+  {% include locale.html lang="ru" policy="policy-ru.md" %}
+  {% include locale.html lang="en" policy="policy-en.md" %}
+</body>
+</html>
